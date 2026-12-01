@@ -1,0 +1,492 @@
+tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_verified,new.band,codes,notes,field.recorders,data.enter,survey.ID,year,month,day
+100498,1,caco,163,1003,16.7,14.2,2,South,40.6,51.12,51.19,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100516,1,litu,1089,1004,17.9,2.3,2,South,25.74,35.92,,,BA,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100562,1,litu,669,1004,9.1,19.2,2,South,59.13,66.05,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100612,1,litu,1276,1003,12,4.4,2,South,115.74,116.21,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100754,1,quru,461,1005,3.8,6.8,2,South,87.11,103.48,103.42,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100771,1,quru,1020,1005,8.5,17,2,South,123.01,121.47,121.57,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100905,1,litu,693,1008,10,1.6,2,South,72.84,70.04,70.33,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100906,1,litu,506,1008,9.3,1.1,2,South,45.02,45.56,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100955,1,quru,314,1010,16.7,6.8,2,South,33.07,38.2,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100960,1,quru,650,1010,13.8,10.5,2,South,53.9,77.27,77.2,,BA,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+100963,1,caovl,208,1010,11.1,14.7,2,South,27.92,34.77,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+101008,1,tiam,190,1006,4.2,11.6,2,South,45.15,44.95,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+101075,1,qupr,373,1008,3,13.1,2,South,18.81,26.42,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+101111,1,litu,106,1011,0.1,1.3,2,South,45.87,48.64,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+101118,1,litu,236,1011,0.3,3,2,South,69.1,78.27,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+101223,1,qupr,694,1013,9.4,17.8,3,South,110.79,109.22,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+102148,1,cato,253,1019,2,15.4,5,North,28.8,28.77,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102149,1,cagl,72,1020,1.4,0.2,5,North,9.78,12.68,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102150,1,qual,506,1020,4.3,2.1,5,North,16.34,23.46,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102154,1,qual,517,1020,5.4,8.5,5,North,24.53,23.16,23.52,,,Needs new clip,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102163,1,cato,103,1020,14.3,14.8,5,North,11.88,15.64,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102177,1,qual,735,1020,3.4,11.7,5,North,36.36,42.32,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102199,1,cagl,487,1021,1.3,8,5,North,31.97,44.38,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102258,1,qual,435,1022,10.3,17.4,5,North,26.87,28.53,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102261,1,qual,687,1022,5.3,20,5,North,83.66,91.79,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102262,1,qual,543,1022,1.8,20,5,North,120.14,123.77,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102264,1,qual,404,1022,1.5,14.2,5,North,77.14,76.26,76.27,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102303,1,quve,924,1024,8.2,0.9,5,North,71.83,70.16,69.01,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+102348,1,qual,900,1025,16.5,11.5,7,North,99.56,100.71,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102364,1,qual,658,1025,2.1,18,7,North,24.83,22.9,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102371,1,qual,808,1026,1.6,6.6,7,North,15.55,20.9,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102438,1,litu,473,1028,8.5,16.6,7,North,125.58,134.54,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102438,2,litu,476,1028,8.5,16.6,7,North,22.87,26.31,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102439,1,litu,224,1028,4.3,19.6,7,North,24.73,23.88,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102441,1,litu,520,1029,1.3,3,7,North,120.53,125.9,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102443,1,litu,518,1029,4.1,7,7,North,90.02,91.28,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102444,1,litu,685,1029,4.3,5.3,7,North,140.24,150.02,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102446,1,litu,501,1029,0.5,3.7,7,North,91.77,96.3,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102446,2,litu,273,1029,0.5,3.7,7,North,36.82,35.46,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102475,1,litu,855,1030,20,14.3,8,North,64.84,70.82,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+102501,1,litu,657,1031,9.8,17.3,7,North,38.15,412.07,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102502,1,ulru,140,1031,0.1,18.6,7,North,7.39,10.7,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+102509,1,quve,924,1032,9.6,0.9,7,North,44.08,56.76,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+10469,1,litu,931,109,9.7,1,3,South,15.1,33.52,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+10587,1,litu,1002,113,2.6,13,3,South,126.67,133.83,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+10609,1,cagl,444,111,19.5,2.9,3,South,31.64,59.91,,,RE,"No spring, estimated measure",Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+10643,1,fagr,693,112,0.6,13,3,South,35.63,42.79,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+10669,1,cagl,811,114,6.1,12.3,3,South,37.73,35.08,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+10671,1,quru,930,114,6.2,14.5,3,South,72.33,71.01,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+110526,1,ceca,153,1103,15.1,3,2,South,33.48,36.79,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+110680,1,litu,715,1104,2,6.5,2,South,77.46,86.45,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+110788,1,litu,670,1104,19.9,11.7,2,South,54.2,51.45,51.51,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+110791,1,litu,666,1104,11.3,10,2,South,40.12,38,37.99,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+110798,1,litu,750,1104,16,15.5,2,South,91.59,96.2,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+110901,1,litu,562,1105,20,4.1,2,South,26.88,25.92,25.92,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111014,1,litu,698,1107,13.9,12.2,2,South,47.97,52.16,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111030,1,litu,623,1107,15.1,19.9,2,South,21.91,20.6,20.58,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111032,1,litu,622,1107,10.3,19,2,South,93.36,95.04,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111032,2,litu,440,1107,10.3,19,2,South,81.05,81.33,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111039,1,litu,473,1108,19.7,4.1,2,South,42.81,45.06,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111092,1,litu,599,1110,18.3,17.7,2,South,98.28,109.1,,,,Most of tag eaten by tree,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111093,1,litu,510,1110,13.4,16.4,2,South,25.35,40.05,40.06,,,Most of tag eaten by tree,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+111305,1,caovl,234,1113,4.7,19.3,3,South,3.28,5.66,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+112014,1,cagl,515,1117,18,11.2,5,North,15.81,26.28,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112057,1,acru,728,1117,8.8,4.2,5,North,17.79,26.39,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112130,1,qual,149,1119,17.2,18.3,5,North,13.49,11.6,11.69,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112136,1,pist,315,1120,13.9,2.5,5,North,113.3,112.2,112.53,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112137,1,qual,607,1120,13.4,3.9,5,North,105.75,119.21,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112142,1,qual,418,1120,16,3.5,5,North,14.92,24.26,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112192,1,quve,345,1121,9.1,13.1,5,North,10.71,10.36,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112250,1,pist,470,1122,10.8,18.4,5,North,58.23,55.51,55.46,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112252,1,litu,495,1122,13.6,19.4,5,North,44.09,55.05,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+112316,1,quve,855,1125,8.7,1,8,North,0,NA,0,,,Can’t find says tree down band removed,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112342,1,nysy,199,1125,14.2,16.7,8,North,8.89,8.99,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112350,1,cagl,621,1126,11.7,5.6,8,North,120.89,118.16,118.9,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112466,1,cato,240,1129,17.5,7.1,8,North,30.56,33.98,33.99,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112467,1,litu,484,1129,19.6,12.5,8,North,98.86,98.44,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112480,1,litu,625,1131,14.4,10.9,8,North,106.76,109.28,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112481,1,litu,468,1131,14.9,14.4,8,North,89.52,92.3,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112482,1,litu,271,1131,17.8,15.9,8,North,26.85,26.61,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+112698,1,ulru,114,1128,17.9,18.2,8,North,46.95,50.44,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+12025,1,quru,941,117,5,16.3,4,North,62.97,103.37,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+120278,1,litu,892,1201,5,8.6,2,South,90.24,105.7,105.62,,RT,Tag eaten by tree,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+120755,1,litu,705,1204,6.8,10,2,South,60.04,65.39,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+120777,1,litu,553,1205,3.8,0.2,2,South,24.17,27.32,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+120781,1,litu,637,1205,3,2.2,2,South,35.76,33.53,33.53,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+120790,1,litu,478,1205,0.4,6.2,2,South,55.84,61.73,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121195,1,quru,974,1211,12.4,0.4,2,South,60.99,60.15,,,RT,Band above dbh? Number on band faded,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121221,1,litu,120,1207,1.7,19.3,2,South,12.62,12.47,12.61,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121275,1,qupr,260,1209,1.7,16.9,2,South,39.4,39.18,39.18,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121291,1,qupr,479,1210,2.8,9.4,2,South,61.2,73.1,,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121301,1,caovl,257,1211,1.2,2.5,2,South,33.29,32.13,32.15,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121305,1,quru,793,1211,1.1,11.2,2,South,52.53,53.04,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+121367,1,nysy,282,1216,4.6,10.8,5,North,106.49,106.49,,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+121374,1,juni,378,1216,0.7,18.5,5,North,34.83,34.76,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+121438,1,caco,404,1215,19.1,6.5,3,North,66.79,75.39,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+122006,1,acru,452,1217,9.9,8.3,5,North,15.94,16.44,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122009,1,acru,303,1217,1.2,4.1,5,North,52.33,52.34,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122120,1,qual,342,1220,2.6,0.6,5,North,47.09,51.48,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122121,1,pist,318,1220,1.6,2.3,5,North,74.85,81.71,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122136,1,quru,666,1220,5.5,7.6,5,North,65.86,66.13,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122150,1,pist,342,1221,0.8,0.7,5,North,14.01,13.75,13.77,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122154,1,pist,148,1221,5.8,5.2,5,North,4.3,4.45,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122184,1,pist,246,1222,2.9,13.9,5,North,31.38,30.52,30.5,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122185,1,pist,162,1222,5.6,14.9,5,North,5.8,6.09,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122189,1,qual,708,1222,5.5,19.5,5,North,30.58,29.78,29.61,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122248,1,qual,598,1222,10.5,13.1,5,North,102.06,108.85,,,BA,Band got caught but we fixed it,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122303,1,qual,664,1223,1.9,8.5,5,North,32.72,30.77,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+122343,1,qual,660,1225,10.7,14.4,8,North,73.94,NA,0,,RE,Spring lost,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122427,1,qual,875,1227,17,15.6,8,North,116.43,117.6,,,BA,Band was twisted we readjusted it,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122439,1,cagl,182,1228,12.6,13,8,North,38.91,40.79,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122450,1,ulru,268,1225,3,19.1,8,North,56.84,66.33,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122458,1,cagl,238,1226,4.6,4.9,8,North,28.67,32.33,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122482,1,litu,596,1228,14.5,2.4,8,North,28.53,26.82,26.98,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122486,1,litu,661,1228,2.7,17,8,North,64.77,71.35,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122489,1,cagl,290,1229,2.8,4.3,8,North,80.36,85.18,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122492,1,litu,560,1229,2.5,11.5,8,North,94.4,102.46,,,RT,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122522,1,litu,442,1232,3.4,17.4,8,North,18,19.33,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+122561,1,litu,710,1231,0,10.5,8,North,82.23,93.29,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+12259,1,litu,1045,125,16.3,1.5,4,North,20.51,18.08,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+12416,1,cato,131,129,17.1,16.1,4,North,22.54,25.93,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+130348,1,litu,626,1302,19.9,1.9,1,South,87.1,96.06,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+130838,1,litu,693,1305,12.2,1,2,South,114.18,111.54,111.69,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+131009,1,quve,806,1308,13.9,0.7,2,South,93.55,91.54,91.58,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+131087,1,quru,712,1310,17.3,17.8,2,South,149.61,149.55,149.55,,RT,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+131092,1,litu,515,1311,13.1,2.7,2,South,127.83,135.89,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+131096,1,litu,289,1311,19,4.7,2,South,22.56,22.11,22.11,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+131188,1,litu,635,1313,10,15.3,3,South,118.27,126.28,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+131233,1,litu,317,1313,18.3,19.6,3,South,11.2,11.23,,,,Tag # written on band is wrong,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+131239,1,quru,651,1314,19.5,5.7,3,South,46.43,46.67,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+131364,1,acru,487,1316,12,12.9,5,North,127.56,128.07,,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+131422,1,caco,163,1316,13.4,9.6,5,North,44.97,60.54,60.46,,,vine under band,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132077,1,qual,649,1319,9.9,15.9,5,North,65.22,64.26,64.45,,RT,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132171,1,litu,568,1320,13.7,6.7,5,North,112.23,118.2,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132280,1,fram,114,1324,6.1,18.2,5,North,20.73,NA,0,,RE,No band looks alive,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132302,1,quru,951,1321,13,14.4,5,North,92.79,NA,0,,,Band removed,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132311,1,qual,568,1322,12.9,14.2,5,North,59.91,66.05,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132321,1,quru,659,1323,17.6,1,5,North,28.89,38.26,,,BA,Tucked end back under,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+132371,1,quru,792,1325,19.9,12.9,8,North,75.58,107.11,107.16,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+132529,1,litu,936,1329,16.6,13.2,8,North,113.51,NA,0,,RE,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+132539,1,litu,640,1331,15,15.9,8,North,93.15,92.8,,,RT,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+132542,1,quve,751,1332,15.4,2.9,8,North,54.62,62,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+132545,1,litu,466,1332,9.5,11.2,8,North,45.6,48.12,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+140609,1,litu,1134,1403,4.3,3.6,1,South,84.64,NA,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+140646,1,litu,763,1405,1,8.3,2,South,30.9,41.11,41.11,,"BA, NN, RT",Faded number on band,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+140813,1,litu,751,1410,8.3,11.2,2,South,27.11,35.45,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+140821,1,litu,574,1411,4.6,0.4,2,South,102.9,107.59,,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+140825,1,litu,542,1411,8,5.9,2,South,94.98,93.3,93.3,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+140829,1,litu,662,1411,0.6,4.9,2,South,97.22,106.13,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+140833,1,litu,597,1411,5.6,9.5,2,South,53.28,60.83,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+140872,1,litu,661,1413,6.1,14.9,3,South,12.83,22.87,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+141216,1,caco,163,1415,2.1,6.2,3,South,56.61,65.39,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+142113,1,cagl,488,1417,3,5,5,North,55.36,56.67,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+142380,1,qual,611,1425,6.8,13.1,8,North,104.81,104.58,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142399,1,qual,650,1427,14.4,0.5,8,North,75.39,88.7,,,BA,"Band twisted, we untwisted","Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142521,1,pist,508,1422,6.4,11.1,5,North,55.42,53.27,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+142527,1,cagl,170,1422,1.9,18.4,5,North,43.85,47.92,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+142548,1,qual,625,1424,4,4.7,5,North,58.98,66.88,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+142575,1,quve,552,1426,1.8,6.4,8,North,44.99,64.65,64.49,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142650,1,ceca,118,1430,17.4,5.7,8,North,22.23,25.88,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142656,1,litu,440,1431,12.4,12.8,8,North,92.6,95.1,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142727,1,litu,958,1431,1.7,8.2,8,North,34.69,38.2,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142729,1,litu,487,1431,4.7,14.7,8,North,84.87,84.35,84.4,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142730,1,litu,718,1431,9.9,14.7,8,North,126.87,135.06,,,BA,Straightened spring,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142731,1,litu,540,1432,8.2,2.3,8,North,80.52,82.64,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142732,1,cagl,229,1432,1.6,1.2,8,North,56.06,62.48,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+142733,1,litu,653,1432,0.5,5.4,8,North,108.42,116.78,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+143707,1,cagl,150,1426,0.9,1.6,8,North,26.29,28.98,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+150781,1,ulru,133,1504,1.2,18.5,1,South,14.5,21.1,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+152153,1,ploc,1014,1520,6.8,0.3,6,North,30.22,56.33,56.14,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+152513,1,qupr,625,1525,4.6,19.2,9,North,38.56,42.65,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+152673,1,litu,961,1530,3.6,18.8,9,North,141.82,NA,0,,RE,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+152701,1,litu,971,1531,11.3,15.7,9,North,100.91,106.48,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+160713,1,litu,940,1603,10.4,13.7,1,South,39.05,61.71,61.75,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+160742,1,litu,919,1605,19.3,6.6,1,South,36.82,43.95,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+160805,1,quve,621,1610,17.8,9.9,1,South,14.29,18.42,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+160814,1,cato,447,1611,14.3,5.7,1,South,13.92,17.62,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+160862,1,ploc,889,1614,12.4,15.2,1,South,38.13,78.36,78.3,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+160910,1,litu,1039,1607,8.6,1.1,1,South,86.94,83.38,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+161578,1,qual,239,1616,5.6,14.7,6,North,50.54,63.38,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+162024,1,quve,297,1618,9.7,9.7,6,North,25.35,28.56,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+162293,1,qual,896,1623,3,9.4,6,North,18.97,24.95,,,,band around two stems,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+162439,1,quru,874,1627,16.3,0.3,9,North,123.41,128.44,,,BA,"Band was caught on nail, we fixed it","Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+162446,1,quru,822,1630,14.1,2.9,9,North,101.98,100.6,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+162541,1,qupr,414,1627,3.4,15.4,9,North,34.45,38.57,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+162543,1,qual,904,1627,7.5,16.6,9,North,106.42,107.63,,,,Band is about to break possibly,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+170175,1,litu,984,1702,4.7,1.6,1,South,57.55,79.64,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+170992,1,litu,740,1704,12.2,15.2,1,South,33.02,44.97,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+170994,1,litu,594,1704,18.4,16.1,1,South,67.39,73.4,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171127,1,litu,802,1705,9.3,1.8,1,South,111.39,123.25,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171254,1,litu,799,1708,15.3,3.4,1,South,28.1,33.77,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171257,1,litu,647,1708,12.2,4.5,1,South,119.86,125.4,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171262,1,litu,663,1708,15.9,8.2,1,South,60.65,67.07,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171348,1,ceca,164,1714,19.4,2.4,1,South,12.94,12.44,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171454,1,caco,124,1714,1.6,13.8,1,South,38.81,37.96,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171456,1,acru,768,1714,0.8,13.4,1,South,83.52,NA,,,,band previously removed,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171462,1,qual,870,1715,7.9,7.5,1,South,112.95,129.91,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171505,1,litu,491,1716,14.1,12.4,6,North,17.24,23.52,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+171506,1,litu,536,1716,12,12.9,6,North,91.47,98.44,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172201,1,cagl,68,1717,19.5,1.2,6,North,44.37,45.51,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172202,1,quru,589,1717,17.1,1.8,6,North,18.27,18.62,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172203,1,qual,378,1717,15.5,0.3,6,North,41.58,40.95,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172205,1,qual,512,1717,16.1,3.5,6,North,37.78,42.2,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172248,1,cato,280,1719,19.2,19.3,6,North,44.43,40.74,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172382,1,juni,478,1723,18.2,14.9,6,North,14.42,16.45,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+172416,1,nysy,204,1725,19.9,15.6,9,North,12.1,12.73,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172417,1,nysy,98,1725,20,18.4,9,North,19.58,19.82,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172418,1,nysy,295,1725,20,19.5,9,North,31.55,31.26,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172421,1,cagl,260,1725,14.7,20,9,North,52.61,60.84,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172423,1,litu,406,1726,18.4,1.6,9,North,141.28,NA,0,,RE,Outgrew window can’t measure,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172556,1,litu,887,1729,5.1,3.9,9,North,37.23,45.89,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172624,1,litu,499,1731,17.1,14.5,9,North,93.61,100.09,,,NN,Tag hanging,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+180235,1,litu,1072,1802,11,4.6,1,South,75.71,95.11,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180648,1,juni,301,1804,7.5,10.9,1,South,2.95,3.87,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180654,1,litu,394,1805,6,0.3,1,South,96.77,105.79,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180691,1,litu,790,1807,6.2,17.3,1,South,0,NA,,,,band previously removed,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180728,1,litu,422,1804,3.1,12.7,1,South,70.48,73.91,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180903,1,litu,331,1808,4.8,2.3,1,South,34.82,35.74,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180904,1,litu,400,1808,2.8,6.5,1,South,96.57,102.09,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180931,1,quve,822,1809,8.2,19.4,1,South,52.71,53,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180948,1,qupr,134,1811,1,9.5,1,South,14.65,17.61,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180984,1,litu,985,1813,4,11.8,1,South,122.18,127.43,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+180991,1,ploc,963,1814,1.5,6.7,1,South,57.63,72.16,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+181030,1,qual,795,1816,5.4,10.6,6,North,23.61,22.92,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+181033,1,litu,573,1816,3.4,18.6,6,North,85.85,100.94,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+182207,1,qual,560,1817,5.6,11.2,6,North,12.24,13.89,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+182208,1,quru,559,1817,4,10.1,6,North,40.97,54.49,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+182376,1,ploc,702,1823,2.9,12.6,6,North,88.29,NA,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+182398,1,ceca,114,1825,0.6,5.5,9,North,24.71,NA,,,,Band was removed,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+182471,1,ceca,91,1829,2.6,19,9,North,0,NA,,,RE,Outgrew window,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+182491,1,litu,440,1831,7.6,7.9,9,North,124.58,129.15,,,,Close to outgrowing,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+182570,1,juni,568,1823,10.5,1,6,North,28.3,37.03,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+182681,1,litu,635,1829,13,1,9,North,80.16,88.94,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+182693,1,litu,894,1830,15.3,13.2,9,North,106.38,NA,,,RE,No band,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+190065,1,litu,569,1902,18.8,0.4,1,South,54.6,58.41,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190067,1,litu,760,1902,19,2.2,1,South,107.21,105.24,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190071,1,litu,228,1902,20,4.3,1,South,49.52,55.35,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190115,1,litu,982,1902,4.8,18.6,1,South,56.76,66.54,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190413,1,litu,1046,1904,14.7,5.6,1,South,51.71,49.45,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190426,1,litu,1080,1904,11,16,1,South,66.21,78.64,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190429,1,litu,745,1904,12.5,19.1,1,South,22.69,25.39,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190568,1,juni,955,1912,2.6,18.8,1,South,121.96,117.88,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190655,1,litu,583,1907,12.9,16.1,1,South,101.35,105.15,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190658,1,litu,488,1907,10.6,16.7,1,South,77.14,80.03,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190670,1,litu,577,1908,8,3.2,1,South,50.66,53.15,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190694,1,quru,1353,1909,18.2,14.7,1,South,80.64,79.81,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190704,1,caco,222,1910,15.2,4.3,1,South,36.99,43.19,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190793,1,litu,639,1914,12.2,1.3,1,South,47.92,53,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190794,1,quru,692,1914,10.6,1.4,1,South,92.86,118.4,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+190798,1,cagl,284,1914,12.5,8.4,1,South,23.26,27.25,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+192008,1,qual,719,1917,12,2,6,North,110.67,130.95,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+192133,1,caovl,579,1923,11.7,2.3,6,North,72.66,69.89,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+192244,1,qual,478,1919,18.1,16.8,6,North,98.14,97.65,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+192437,1,litu,463,1925,17,11.5,9,North,58.26,NA,0,,RE,Loose band hanging off,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192466,1,quru,869,1926,13.3,1.7,9,North,80.02,78.92,79.03,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192484,1,quru,457,1926,17.4,11.2,9,North,132.66,133.2,,,RE,Very close to outgrowing window but hasn’t yet_ I think I overwrote the previous measure with my 11/23 measure!,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192527,1,litu,529,1928,11.9,5,9,North,121.32,126.19,,,RE,Ver close to outgrowing window but hasn’t yet,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192528,1,litu,605,1928,12.4,9.7,9,North,69.57,79.52,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192533,1,litu,429,1928,18.4,17.2,9,North,24.08,30.16,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192534,1,litu,583,1928,13.3,17.4,9,North,29.46,34.48,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192542,1,litu,335,1929,18.9,3.8,9,North,71.03,69.61,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192543,1,litu,459,1929,14.9,4.4,9,North,82.36,87.4,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192546,1,litu,555,1929,17.4,7.3,9,North,135.49,141.42,,,RE,Will outgrow soon,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192548,1,litu,494,1929,15.3,11.3,9,North,35.59,42.57,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192560,1,qual,970,1930,12.9,19.5,9,North,85.42,85.11,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192619,1,quru,845,1926,12.6,8.5,9,North,67.04,66.56,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+200142,1,litu,635,2002,1.3,3.5,1,South,70.31,68.88,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200151,1,litu,723,2002,6.9,4,1,South,125.32,133.53,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200547,1,litu,690,2005,2.6,1.1,1,South,42.62,45.04,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200551,1,litu,602,2005,1,5.3,1,South,0,33.71,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200577,1,juni,544,2007,6.1,9.6,1,South,4.9,2.72,,,,Possibly dead,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200586,1,juni,451,2007,2,13.9,1,South,32.55,35.03,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200676,1,litu,905,2008,12.2,6.9,1,South,49.52,54.66,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200812,1,juni,559,2008,8,1.2,1,South,51.57,54.02,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200818,1,litu,351,2008,4.4,3.9,1,South,24.17,25.17,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+200822,1,litu,882,2008,5.6,10.3,1,South,51.13,58.81,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201171,1,ceca,115,2011,8.7,9.4,1,South,11.32,12.06,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201180,1,caco,137,2011,10.5,14.6,1,South,38.88,47.4,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201207,1,litu,1354,2012,10,17.3,1,South,0,NA,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201261,1,juni,500,2013,0.3,17.3,1,South,70.62,86.99,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201264,1,litu,451,2014,0.3,6.8,1,South,99.43,NA,,,RE,"broken, band removed",Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201274,1,litu,630,2014,5.3,8.9,1,South,37.95,42.2,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201278,1,litu,681,2014,2.2,11.8,1,South,48.02,50.38,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201279,1,quru,511,2014,1.9,13,1,South,81.24,106.41,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201331,1,qupr,447,2015,14.3,9.5,1,South,49.49,53.66,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201432,1,quve,457,2016,0.3,12.5,6,North,128.22,138.88,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+201441,1,litu,834,2016,11.8,19.2,6,North,108.07,123.44,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202050,1,qual,501,2019,9.2,14.5,6,North,62.07,66.4,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202072,1,qual,741,2020,2.1,10.8,6,North,85.23,82.62,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202201,1,cato,151,2017,3.2,1.1,6,North,0,NA,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202203,1,quru,537,2017,9.2,1.4,6,North,38.2,67.87,67.71,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202212,1,quve,632,2017,4.3,9.5,6,North,35.53,49.98,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202215,1,qual,570,2017,5.5,11.7,6,North,29.81,27.92,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202276,1,caovl,265,2019,7.1,13.8,6,North,17.31,19.1,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202283,1,litu,334,2020,4.5,2.9,6,North,69.92,69.42,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202336,1,cagl,473,2022,3,10.7,6,North,45.82,60.04,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202337,1,cagl,461,2023,1,0.2,6,North,134.21,150.82,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
+202444,1,litu,713,2025,0.9,12.5,9,North,86.5,97.03,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+202449,1,litu,641,2026,0,1,9,North,51.69,57.87,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+202543,1,litu,253,2028,0.5,15.6,9,North,24.65,35.88,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+202550,1,litu,603,2029,2.1,10.7,9,North,61.51,68.17,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+202686,1,ulru,142,2025,7.2,16.2,9,North,0,NA,0,,RE,No band yet,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+20587,1,litu,1310,208,14.8,1.3,3,South,97.57,NA,,,RE,No band,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+20617,1,litu,901,209,6.9,7.6,3,South,95.22,104.67,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+20712,1,litu,949,212,1.5,8.3,3,South,133.51,140.49,,,"BA, RE",,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+20737,1,tiam,189,213,12.6,3.8,3,South,25.97,28.5,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+22004,1,litu,861,217,8.6,1.7,4,North,120.86,124.89,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22041,1,litu,868,217,1.8,19,4,North,98.28,101.52,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22070,1,cato,75.8,218,2.3,11.4,4,North,13.34,12.5,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22141,1,tiam,147,221,1.9,1.2,4,North,23.43,25.31,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22170,1,litu,1151,221,7.9,13.8,4,North,62.59,68.16,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22186,1,tiam,380,222,17,7.5,4,North,33.54,33.8,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22315,1,caco,575,225,11,4,4,North,45.13,38.54,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+22489,1,cato,143,229,16.1,1.8,4,North,16.2,22.74,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+30225,1,qual,275,306,20,3.1,3,South,43.71,45.66,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30233,1,fagr,1109,306,15.6,16.2,3,South,21.43,21.22,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30234,1,fagr,84,306,15.3,18.5,3,South,30.08,30.87,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30262,1,cagl,354,311,1.7,12,3,South,22.04,31.75,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30273,1,fagr,490,311,9.6,4.1,3,South,24.19,29.28,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30331,1,cagl,239,306,8.3,19.5,3,South,52.75,52.38,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30333,1,fagr,266,306,14,19.3,3,South,147.82,149.32,,,RT,"Estimate measure, gap too wide",Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30339,1,litu,620,307,8.6,4.1,3,South,34.79,33.24,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30339,2,litu,557,307,8.6,4.1,3,South,39.56,38.38,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30339,3,litu,162,307,8.6,4.1,3,South,61.32,60.6,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30462,1,litu,524,313,16.2,19,3,South,38.53,42.32,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30467,1,litu,638,314,17.3,3,3,South,24.55,23.78,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30512,1,quru,900,313,2.9,14.3,3,South,38.91,38.61,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+30584,1,quve,955,316,2.2,14.4,4,North,74.17,75.62,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32097,1,litu,661,320,17.9,3,4,North,69.26,74.82,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32126,1,litu,1058,321,9.6,5,4,North,53.98,54.29,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32167,1,cagl,163,322,12.8,3.8,4,North,11.31,16.54,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32180,2,tiam,192,322,6.4,12.3,4,North,24.03,27.45,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32251,1,tiam,175,323,10.3,10.3,4,North,30.89,31.34,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32381,1,qupr,889,327,4.6,12.8,4,North,51.85,50.03,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+32423,1,litu,969,329,17.6,13.1,4,North,18.58,113.78,113.78,,,Band is backward,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+40465,1,qupr,473,404,8.2,12.5,2,South,132.04,132.03,,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+40562,1,fagr,88,406,6.3,16.2,3,South,9.08,9.56,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40563,1,fagr,440,406,3.6,17.8,3,South,53.32,53.57,,,RT,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40564,1,fagr,72,406,2.4,12.4,3,South,13.87,15.17,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40566,1,cagl,301,406,1.1,9.4,3,South,69.08,69.64,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40567,1,fagr,112,406,1.6,7.2,3,South,14.3,14.82,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40568,1,fagr,229,406,0.1,5.2,3,South,116.73,117.73,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40569,1,litu,345,407,5.6,1.7,3,South,20.35,28.14,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40635,1,cato,274,408,18.7,1,3,South,87.34,84.7,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40941,1,litu,650,413,6,15.4,3,South,66.93,91.21,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40942,1,acru,428,414,2.2,2,3,South,26.98,26.11,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+40972,1,litu,871,415,7.2,9.6,3,South,100.64,115.03,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+42009,1,ploc,611,417,19.5,3.7,4,North,33.1,42.96,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+50364,1,qual,700,507,4.2,18.1,2,South,52.97,50.34,50.35,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+50525,1,qual,529,512,8.3,7.4,3,South,87.78,98.5,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+50562,1,quru,715,514,6.9,12.5,3,South,114.26,115,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+50622,1,qual,660,513,16.8,9.4,3,South,58.9,65.48,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+50646,1,quru,368,514,19.6,9.4,3,South,78.58,88.85,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+50650,1,litu,194,514,19.5,14.9,3,South,22.92,21.83,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+50654,1,litu,751,514,17.2,19.1,3,South,105.07,111.13,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+52190,1,quru,1045,522,16.4,3.4,4,North,129.09,131.2,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+52344,1,cagl,272,528,14.3,5.9,4,North,18.03,19.62,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+52384,1,caovl,125,529,1.2,13.1,4,North,12.88,19.3,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+60266,1,cato,511,604,5.5,9.2,2,South,37.42,36.68,36.7,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+60456,1,caca,50,614,5.3,15,3,South,11.9087,11.98,,,RE,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60457,1,caca,106,614,4,15.2,3,South,0,NA,,,DC,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60458,1,fagr,313,615,1.9,0,3,South,19.09,20.02,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60459,1,fagr,126,615,2,3,3,South,39.47,40.23,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60462,1,fagr,256,615,5.6,7.6,3,South,62.47,63.36,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60463,1,juni,510,615,7.2,8,3,South,128.28,124.78,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60468,1,caca,76,615,5.4,9.6,3,South,16.23,17.66,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60469,1,cofl,74,615,6.8,9.8,3,South,11.6,11.29,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60566,1,fagr,235,614,10,11,3,South,54.06,54.87,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60567,1,litu,567,614,11.6,11.2,3,South,95.51,97.44,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60568,1,caca,104,614,15.5,15.6,3,South,36.23,37.94,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60573,1,tiam,284,614,8.5,16.3,3,South,99.22,99.23,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60576,1,caca,109,615,17.1,1,3,South,13.58,14.58,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60577,1,litu,584,615,12.7,1.4,3,South,74.96,81.18,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60578,1,caca,86,615,13.2,9.9,3,South,17.94,21.93,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60581,1,litu,707,615,19.8,9.3,3,South,61.55,68.22,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60582,1,quru,304,615,20,10.2,3,South,32.73,32.93,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60586,1,caca,78,615,16.2,9.3,3,South,84.32,23.04,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+60588,1,caco,311,615,13.4,7.3,3,South,84.37,83.69,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+62114,1,quve,324,619,18.7,12.6,4,North,108.58,108.53,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62121,1,cato,115,619,5.1,12.8,4,North,13.76,13.65,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62128,1,quve,865,620,8,0.8,4,North,0,18.71,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62181,1,quve,1150,621,8.8,13.5,4,North,50.62,51.02,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62241,1,litu,967,623,13.9,0.7,4,North,62.04,67.69,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62285,1,quru,745,625,4.8,2,7,North,140.47,153.57,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62300,1,quve,426,625,13.8,17.5,7,North,100.88,107.97,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62312,1,cato,130,626,14.3,0.4,7,North,5.74,5.54,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62449,1,qual,915,632,18.7,3.9,7,North,46.93,55.62,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+70096,1,quru,946,704,3.3,12.7,2,South,57.88,56.54,56.54,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70146,1,quve,669,706,8.8,7.2,2,South,35.19,37.41,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70220,1,qual,578,702,18.3,0.8,3,South,32.29,33.25,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+70278,1,qupr,715,704,15.6,15.4,2,South,128.37,123.67,123.77,,"BA, NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70292,1,cagl,470,705,14.6,2.1,2,South,101.38,112.1,,,BA,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70352,1,litu,775,707,18.5,11,2,South,15.35,20.44,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70358,1,litu,394,708,18.4,2,2,South,49.11,55.14,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70433,1,litu,743,710,11.4,13.8,2,South,71.67,81.71,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70492,1,nysy,227,714,0.1,11.2,3,South,0,NA,,,RE,No band,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+70493,1,litu,567,714,0.3,15.2,3,South,48.82,52.18,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+70494,2,caca,74,714,0.4,15.7,3,South,10.51,10.56,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+70495,1,caca,92,714,1.7,18.6,3,South,37.17,39.97,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+70519,1,qual,562,711,15.5,3.3,2,South,107.12,106.22,106.22,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70536,1,qual,625,711,11.9,7.4,2,South,75.26,75.23,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70579,1,caovl,245,714,19.2,4.3,2,South,60.48,57.49,57.48,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70581,1,quru,650,714,13.7,1.2,3,South,44.34,NA,,,DS,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+72104,1,qual,267,718,6.2,17.8,4,North,43.8,54.4,,,,Replace tag,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72107,1,fagr,441,719,8,1.2,4,North,37.29,51.02,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72115,1,litu,505,719,11.2,10.7,4,North,16.45,15.36,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72116,1,litu,517,719,14.4,10.8,4,North,95.17,21.83,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72122,1,caca,83,719,19.9,19,4,North,11.16,11.34,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72124,1,quru,828,719,12.5,19.4,4,North,133.94,134.46,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72149,1,litu,586,720,13.8,0.7,4,North,77.47,82.66,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72173,1,qual,461,720,6,10.2,4,North,47.68,54.07,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72210,1,qual,881,721,5.2,11.5,4,North,83.32,79.89,,,,Replace tag,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72232,1,qual,757,722,14.5,12.6,4,North,40.32,47.05,,,,Replace tag,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72248,1,caovl,335,723,15,0.3,4,North,86.92,87.22,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72308,1,qual,670,725,15.2,13.3,7,North,90.09,88.83,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72322,1,litu,256,726,18.1,0.3,7,North,44.67,45.32,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72324,1,litu,720,726,14.4,6.6,7,North,131.94,130.05,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72337,1,quru,955,727,7.9,2.6,7,North,108.2,108.65,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72348,1,quru,987,727,12,15.1,7,North,107.14,106.77,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72357,1,quru,957,728,1.7,2,7,North,107.62,108.2,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72375,1,litu,700,728,13.7,17.1,7,North,130.24,130.24,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72377,1,litu,796,728,10.6,16.1,7,North,100.52,113.54,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72447,1,litu,640,732,14.9,4.1,7,North,20.61,28.88,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72448,1,litu,509,732,18.9,4.7,7,North,101,105.67,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+80100,1,litu,603,804,2.4,10.8,2,South,113.9,120.52,120.74,,BA,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+80121,1,quve,120,801,8.8,19.2,3,South,5.06,6.74,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+80401,1,caco,480,807,7.4,19.6,2,South,74.94,71.45,71.33,,BA,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+80554,1,caovl,551,813,6.9,11.2,2,South,119.42,113,113,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+80559,1,nysy,439,813,8.9,17.8,2,South,7.09,6.69,6.69,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+80615,1,litu,699,810,4.4,16.8,2,South,101.8,119.49,118.44,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+80628,1,quve,553,811,7.5,3,2,South,65.21,66.6,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+80631,1,litu,556,811,0.2,6.1,2,South,65.15,71.59,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+82091,1,caovl,194,819,3.5,1.3,4,North,3.66,5.43,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82117,1,cato,155,819,11.6,14.3,4,North,13.95,15.62,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82125,1,cagl,150,819,1.6,14.3,4,North,36.02,37.3,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82138,1,quru,714,820,1.1,2.7,4,North,48.74,47.6,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82203,1,litu,668,822,8,9.4,4,North,114.12,111.56,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82219,1,ceca,96,822,14.7,18.8,4,North,24.63,25.51,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82223,1,litu,445,822,0.5,17.7,4,North,92.98,98.02,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82226,1,litu,270,823,2,4,4,North,80.14,81.1,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82292,1,litu,519,826,1.8,0.4,7,North,77,81.12,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82298,1,litu,609,826,0.3,5.1,7,North,118.13,124.4,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82326,1,quve,870,827,14.6,8.3,7,North,41.21,39.65,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82357,1,litu,567,828,4,13.8,7,North,147.45,120.66,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82360,1,litu,640,829,2.3,0.7,7,North,96.6,97.21,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82365,1,qual,450,829,4.9,4.7,7,North,80.84,80.11,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82368,1,litu,1014,829,16.8,3.4,7,North,22.9,27.52,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82419,1,litu,847,831,3.3,10,7,North,99.01,106.57,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82421,1,litu,595,831,5.6,14.7,7,North,53.07,58.16,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82422,1,litu,563,831,6.9,19.5,7,North,113.78,113.66,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+82434,1,quve,864,832,6,15.6,7,North,73.59,85.86,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+90162,1,litu,687,904,16.9,11.1,2,South,21.35,27.09,,,BA,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90236,1,ulru,160,902,14.4,2.5,2,South,17.32,21.53,21.53,,,Band tight,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90311,1,cagl,172,904,17.5,15.8,2,South,31.29,35.96,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90354,1,litu,697,905,10.6,5,2,South,48.27,54.43,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90544,1,qupr,199,911,18.5,15.4,2,South,14.03,19.32,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90612,1,quru,596,910,10.7,14,2,South,69.16,82.38,82.32,,RT,No tag,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90631,1,quve,180,911,1.5,13.9,2,South,5.24,5.51,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90660,1,quru,1034,913,4.9,7.9,2,South,31.28,31.23,,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+90684,1,ploc,474,915,9.1,6.2,3,South,70.77,83.62,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+90752,1,qual,558,916,12.4,7.4,5,North,45.42,34.26,,,BA,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+91451,1,litu,605,907,18.7,17.6,2,South,85.36,92.95,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+91474,1,litu,470,908,14.5,4.7,2,South,104.64,107.18,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+91476,1,litu,516,908,18.4,2.4,2,South,115.19,114.35,114.39,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+91477,1,litu,225,908,19.3,3.5,2,South,70.56,70.3,,,,Band tight,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+91486,1,cagl,600,908,17.5,9.2,2,South,104.52,102,102,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+92018,1,acru,559,917,16.2,5.6,5,North,26.51,38.27,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92112,1,litu,547,919,14.4,18.8,5,North,78.2,89.79,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92115,1,acru,162,919,10.1,19.3,5,North,17.21,18.95,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92140,1,cato,62,920,18.7,0.7,5,North,18.8,22.46,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92141,1,cagl,97,920,19.4,4.7,5,North,17.1,23.9,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92237,1,nysy,220,922,14.7,19.5,5,North,19.55,19.36,,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92280,1,quve,701,923,15,6.9,5,North,83.46,99.38,98.94,,,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+92393,1,cagl,652,925,19.8,7.7,7,North,50.81,49.94,,,,Replace tag,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+92414,1,litu,448,926,11.2,0.9,7,North,45.82,53.13,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+92466,1,litu,879,927,0.6,16.3,7,North,99.31,111.56,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+92488,1,litu,737,928,12.7,13.5,7,North,52.4,66.21,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+92545,1,litu,598,931,15.3,15.6,7,North,100.81,97.82,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+92546,1,litu,676,931,16.5,16.7,7,North,101.72,103.13,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+92547,1,litu,654,931,11.7,13.9,7,North,121.91,121.95,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+131364,1,acru,487,1316,12,12.9,5,North,0,NA,0,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+131364,1,acru,487,1316,12,12.9,5,North,0,NA,0,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+142708,1,juni,428,1429,4.3,6.2,8,North,0,NA,0,,DC,tree down,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+172499,1,qual,1077,1730,17,3.1,9,North,0,NA,0,,,BT; two stems above DBH,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+182471,1,ceca,91,1829,2.6,19,9,North,0,NA,0,,RE,Outgrew window,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+182471,1,ceca,91,1829,2.6,19,9,North,0,NA,0,,RE,outgrown,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192484,1,quru,457,1926,17.4,11.2,9,North,0,NA,0,,RE,Very close to outgrowing window but hasn’t yet_ I think I overwrote the previous measure with my 11/23 measure!,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+192484,1,quru,457,1926,17.4,11.2,9,North,0,NA,0,,RE,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
+22601,1,juni,140,231,17.8,10,4,North,0,NA,0,,,Alianthus altissima; replace tree,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+90752,1,qual,558,916,12.4,7.4,5,North,0,NA,0,,BA,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+90752,1,qual,558,916,12.4,7.4,5,North,0,NA,0,,BA,Spring wa undone. Reconnected but likely bad measure,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
