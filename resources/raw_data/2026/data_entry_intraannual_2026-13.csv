@@ -387,6 +387,7 @@ tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_
 62312,1,cato,130,626,14.3,0.4,7,North,5.74,5.54,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 62449,1,qual,915,632,18.7,3.9,7,North,46.93,55.62,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 70096,1,quru,946,704,3.3,12.7,2,South,57.88,56.54,56.54,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
+70126,1,quru,880,705,9.3,12.5,2,South,55.01,NA,0,,RE,"Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK",Brigit Rooney,Jessica Shue,2026.01,2026,3,18
 70146,1,quve,669,706,8.8,7.2,2,South,35.19,37.41,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 70220,1,qual,578,702,18.3,0.8,3,South,32.29,33.25,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
 70278,1,qupr,715,704,15.6,15.4,2,South,128.37,123.67,123.77,,"BA, NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
@@ -401,11 +402,11 @@ tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_
 70519,1,qual,562,711,15.5,3.3,2,South,107.12,106.22,106.22,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 70536,1,qual,625,711,11.9,7.4,2,South,75.26,75.23,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 70579,1,caovl,245,714,19.2,4.3,2,South,60.48,57.49,57.48,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
-70581,1,quru,650,714,13.7,1.2,3,South,44.34,NA,,,DS,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
+70581,1,quru,650,714,13.7,1.2,3,South,44.34,NA,0,,DS,No band on it currently checked 12/3,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
 72104,1,qual,267,718,6.2,17.8,4,North,43.8,54.4,,,,Replace tag,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 72107,1,fagr,441,719,8,1.2,4,North,37.29,51.02,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 72115,1,litu,505,719,11.2,10.7,4,North,16.45,15.36,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
-72116,1,litu,517,719,14.4,10.8,4,North,95.17,21.83,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+72116,1,litu,517,719,14.4,10.8,4,North,95.17,94.99,,,,IK double checked measurement 12/3 and corrected it to 94.99,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 72122,1,caca,83,719,19.9,19,4,North,11.16,11.34,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 72124,1,quru,828,719,12.5,19.4,4,North,133.94,134.46,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 72149,1,litu,586,720,13.8,0.7,4,North,77.47,82.66,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
@@ -481,6 +482,7 @@ tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_
 92547,1,litu,654,931,11.7,13.9,7,North,121.91,121.95,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 131364,1,acru,487,1316,12,12.9,5,North,0,NA,0,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
 131364,1,acru,487,1316,12,12.9,5,North,0,NA,0,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+140751,1,quve,740,1408,9.9,1.5,2,South,108.5,NA,0,,RE,"Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK",Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
 142708,1,juni,428,1429,4.3,6.2,8,North,0,NA,0,,DC,tree down,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 172499,1,qual,1077,1730,17,3.1,9,North,0,NA,0,,,BT; two stems above DBH,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 182471,1,ceca,91,1829,2.6,19,9,North,0,NA,0,,RE,Outgrew window,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
