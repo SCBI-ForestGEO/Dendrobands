@@ -228,7 +228,6 @@ tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_
 182208,1,quru,559,1817,4,10.1,6,North,40.97,54.49,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
 182376,1,ploc,702,1823,2.9,12.6,6,North,88.29,NA,,,RE,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
 182398,1,ceca,114,1825,0.6,5.5,9,North,24.71,NA,,,,Band was removed,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
-182471,1,ceca,91,1829,2.6,19,9,North,0,NA,,,RE,Outgrew window,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 182491,1,litu,440,1831,7.6,7.9,9,North,124.58,129.15,,,,Close to outgrowing,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 182570,1,juni,568,1823,10.5,1,6,North,28.3,37.03,,,,,Jessica Shue,Iris Kennedy,2026.13,2026,11,23
 182681,1,litu,635,1829,13,1,9,North,80.16,88.94,,,,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
@@ -460,7 +459,7 @@ tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_
 90631,1,quve,180,911,1.5,13.9,2,South,5.24,5.51,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 90660,1,quru,1034,913,4.9,7.9,2,South,31.28,31.23,,,"NN, RT",,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 90684,1,ploc,474,915,9.1,6.2,3,South,70.77,83.62,,,,,Jen Jordan,Iris Kennedy,2026.13,2026,11,23
-90752,1,qual,558,916,12.4,7.4,5,North,45.42,34.26,,,BA,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+90752,1,qual,558,916,12.4,7.4,5,North,45.42,34.26,,,BA,Spring wa undone. Reconnected but likely bad measure,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
 91451,1,litu,605,907,18.7,17.6,2,South,85.36,92.95,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 91474,1,litu,470,908,14.5,4.7,2,South,104.64,107.18,,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
 91476,1,litu,516,908,18.4,2.4,2,South,115.19,114.35,114.39,,,,Brigit Rooney,Iris Kennedy,2026.13,2026,11,23
@@ -480,15 +479,14 @@ tag,StemTag,sp,dbh,quadrat,lx,ly,area,location,previous_measure,measure,measure_
 92545,1,litu,598,931,15.3,15.6,7,North,100.81,97.82,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 92546,1,litu,676,931,16.5,16.7,7,North,101.72,103.13,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
 92547,1,litu,654,931,11.7,13.9,7,North,121.91,121.95,,,,,Bill McShea,Iris Kennedy,2026.13,2026,11,23
-131364,1,acru,487,1316,12,12.9,5,North,0,NA,0,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
-131364,1,acru,487,1316,12,12.9,5,North,0,NA,0,,RE,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
 140751,1,quve,740,1408,9.9,1.5,2,South,108.5,NA,0,,RE,"Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK",Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
 142708,1,juni,428,1429,4.3,6.2,8,North,0,NA,0,,DC,tree down,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 172499,1,qual,1077,1730,17,3.1,9,North,0,NA,0,,,BT; two stems above DBH,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 182471,1,ceca,91,1829,2.6,19,9,North,0,NA,0,,RE,Outgrew window,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
-182471,1,ceca,91,1829,2.6,19,9,North,0,NA,0,,RE,outgrown,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
-192484,1,quru,457,1926,17.4,11.2,9,North,0,NA,0,,RE,Very close to outgrowing window but hasn’t yet_ I think I overwrote the previous measure with my 11/23 measure!,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
-192484,1,quru,457,1926,17.4,11.2,9,North,0,NA,0,,RE,,"Iris Kennedy, Daniel Robert O'Rourke",Iris Kennedy,2026.13,2026,11,23
 22601,1,juni,140,231,17.8,10,4,North,0,NA,0,,,Alianthus altissima; replace tree,Bill McShea,Iris Kennedy,2026.13,2026,11,23
-90752,1,qual,558,916,12.4,7.4,5,North,0,NA,0,,BA,,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
-90752,1,qual,558,916,12.4,7.4,5,North,0,NA,0,,BA,Spring wa undone. Reconnected but likely bad measure,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+110061,1,litu,1213,1101,17,10,2,South,59.95,NA,0,,,replace tree,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+32157,1,tiam,392,322,7.5,4,4,North,0,NA,0,,RE,"band missing, replace band note added 12/20/26",Bill McShea,Iris Kennedy,2026.13,2026,11,23
+62224,1,litu,1080,622,3.2,17.3,4,North,0,NA,0,,RE,band fell off checked 12/10/26,Bill McShea,Iris Kennedy,2026.13,2026,11,23
+152561,1,quve,809,1527,11.9,3.1,9,North,0,NA,0,,RE,band to be installed note added 12/10/26,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+12508,1,litu,925,131,10.7,10.4,4,North,0,NA,0,,,band was removed just adding in for consistency but we will need to replace this tree,Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
+72024,1,quve,516,717,20,9.6,4,North,0,NA,0,,,"flagged as replace tree needs a field check, was missed on 11/23",Iris Kennedy,Iris Kennedy,2026.13,2026,11,23
