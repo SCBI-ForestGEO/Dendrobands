@@ -1,59 +1,59 @@
-"","tag","sp","quadrat","measure","dbh","new.band","codes","notes"
-"1",10609,"cagl",111,59.91,444,1,"RE","No spring, estimated measure"
-"2",20587,"litu",208,NA,1310,1,"RE","No band"
-"3",20712,"litu",212,140.49,949,1,"BA, RE",NA
-"4",22070,"cato",218,NA,75.8,0,"RE","79.5 cm; TOMST"
-"5",30233,"fagr",306,NA,1109,0,"RE",NA
-"6",30333,"fagr",306,147.82,266,0,"RE","About to outgrow band"
-"7",32157,"tiam",322,NA,392,1,"RE","band missing, replace band note added 12/20/26"
-"8",40568,"fagr",406,116.73,229,0,"RE","About to outgrow band"
-"9",40635,"cato",408,79.52,274,0,"RE",NA
-"10",50562,"quru",514,114.26,715,0,"RE",NA
-"11",52190,"quru",522,129.09,1045,0,"RE","About to outgrow band"
-"12",60456,"caca",614,11.98,50,1,"RE",NA
-"13",60588,"caco",615,84.37,311,0,"RE","About to outgrow band"
-"14",62114,"quve",619,NA,324,0,"RE","Outgrew band"
-"15",62224,"litu",622,NA,1080,0,"RE","band fell off checked 12/10/26"
-"16",70126,"quru",705,NA,880,0,"RE","Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK"
-"17",70492,"nysy",714,NA,227,0,"RE","No band"
-"18",72124,"quru",719,NA,828,0,"RE","Outgrew band"
-"19",72308,"qual",725,88.53,670,0,"RE",NA
-"20",80554,"caovl",813,119.42,551,0,"BA, RE",NA
-"21",90660,"quru",913,NA,1034,0,"RE","outgrown"
-"22",90752,"qual",916,NA,558,0,"RE",NA
-"23",91477,"litu",908,70.09,225,0,"RE",NA
-"24",102154,"qual",1020,24.53,517,1,"BA, RE",NA
-"25",102348,"qual",1025,87.2,900,1,"RE","two springs"
-"26",121367,"nysy",1216,106.49,282,1,"RE",NA
-"27",122006,"acru",1217,NA,452,0,"RE",NA
-"28",122343,"qual",1225,NA,660,0,"RE","Spring lost"
-"29",131087,"quru",1310,137.51,712,0,"RE",NA
-"30",131364,"acru",1316,128.07,487,0,"RE",NA
-"31",132280,"fram",1324,NA,114,1,"RE","No band looks alive"
-"32",132529,"litu",1329,NA,936,1,"RE",NA
-"33",140609,"litu",1403,NA,1134,1,"RE",NA
-"34",140751,"quve",1408,NA,740,1,"RE","Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK"
-"35",150781,"ulru",1504,21.1,133,1,"RE",NA
-"36",152561,"quve",1527,NA,809,1,"RE","band to be installed note added 12/10/26"
-"37",152673,"litu",1530,NA,961,1,"RE",NA
-"38",161578,"qual",1616,63.38,239,1,"RE",NA
-"39",171257,"litu",1708,125.4,647,1,"RE",NA
-"40",171462,"qual",1715,129.91,870,1,"RE",NA
-"41",172423,"litu",1726,NA,406,1,"RE","Outgrew window can’t measure"
-"42",180235,"litu",1802,95.11,1072,1,"RE",NA
-"43",182376,"ploc",1823,NA,702,1,"RE",NA
-"44",182471,"ceca",1829,NA,91,0,"RE","Outgrew window"
-"45",182491,"litu",1831,124.58,440,1,"RE",NA
-"46",182693,"litu",1830,NA,894,1,"RE","No band"
-"47",190655,"litu",1907,105.15,583,1,"RE",NA
-"48",192437,"litu",1925,NA,463,0,"RE","Loose band hanging off"
-"49",192484,"quru",1926,133.2,457,0,"RE","Very close to outgrowing window but hasn’t yet_ I think I overwrote the previous measure with my 11/23 measure!"
-"50",192527,"litu",1928,126.19,529,1,"RE","Ver close to outgrowing window but hasn’t yet"
-"51",192546,"litu",1929,141.42,555,1,"RE","Will outgrow soon"
-"52",200151,"litu",2002,125.32,723,1,"RE",NA
-"53",200551,"litu",2005,33.71,602,0,"RE",NA
-"54",201264,"litu",2014,NA,451,1,"RE","broken, band removed"
-"55",201432,"quve",2016,138.88,457,1,"RE",NA
-"56",202201,"cato",2017,NA,151,0,"RE",NA
-"57",202337,"cagl",2023,150.82,461,1,"RE",NA
-"58",202686,"ulru",2025,NA,142,1,"RE","No band yet"
+,tag,sp,quadrat,measure,dbh,new.band,codes,notes,replaced_y_n
+1,10609,cagl,111,59.91,444,1,RE,"No spring, estimated measure",
+2,20587,litu,208,NA,1310,1,RE,No band,
+3,20712,litu,212,140.49,949,1,"BA, RE",NA,
+4,22070,cato,218,NA,75.8,0,RE,79.5 cm; TOMST,
+5,30233,fagr,306,NA,1109,0,RE,NA,
+6,30333,fagr,306,147.82,266,0,RE,About to outgrow band,
+7,32157,tiam,322,NA,392,1,RE,"band missing, replace band note added 12/20/26",
+8,40568,fagr,406,116.73,229,0,RE,About to outgrow band,
+9,40635,cato,408,79.52,274,0,RE,NA,
+10,50562,quru,514,114.26,715,0,RE,NA,
+11,52190,quru,522,129.09,1045,0,RE,About to outgrow band,
+12,60456,caca,614,11.98,50,1,RE,NA,
+13,60588,caco,615,84.37,311,0,RE,About to outgrow band,
+14,62114,quve,619,NA,324,0,RE,Outgrew band,
+15,62224,litu,622,NA,1080,0,RE,band fell off checked 12/10/26,
+16,70126,quru,705,NA,880,0,RE,"Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK",
+17,70492,nysy,714,NA,227,0,RE,No band,yes
+18,72124,quru,719,NA,828,0,RE,Outgrew band,
+19,72308,qual,725,88.53,670,0,RE,NA,
+20,80554,caovl,813,119.42,551,0,"BA, RE",NA,
+21,90660,quru,913,NA,1034,0,RE,outgrown,
+22,90752,qual,916,NA,558,0,RE,NA,
+23,91477,litu,908,70.09,225,0,RE,NA,
+24,102154,qual,1020,24.53,517,1,"BA, RE",NA,
+25,102348,qual,1025,87.2,900,1,RE,two springs,
+26,121367,nysy,1216,106.49,282,1,RE,NA,
+27,122006,acru,1217,NA,452,0,RE,NA,
+28,122343,qual,1225,NA,660,0,RE,Spring lost,
+29,131087,quru,1310,137.51,712,0,RE,NA,
+30,131364,acru,1316,128.07,487,0,RE,NA,
+31,132280,fram,1324,NA,114,1,RE,No band looks alive,
+32,132529,litu,1329,NA,936,1,RE,NA,
+33,140609,litu,1403,NA,1134,1,RE,NA,
+34,140751,quve,1408,NA,740,1,RE,"Tree fell on it and knocked the band off, tree is still alive, checked 12/3 by IK",
+35,150781,ulru,1504,21.1,133,1,RE,NA,
+36,152561,quve,1527,NA,809,1,RE,band to be installed note added 12/10/26,
+37,152673,litu,1530,NA,961,1,RE,NA,
+38,161578,qual,1616,63.38,239,1,RE,NA,
+39,171257,litu,1708,125.4,647,1,RE,NA,
+40,171462,qual,1715,129.91,870,1,RE,NA,
+41,172423,litu,1726,NA,406,1,RE,Outgrew window can’t measure,
+42,180235,litu,1802,95.11,1072,1,RE,NA,
+43,182376,ploc,1823,NA,702,1,RE,NA,
+44,182471,ceca,1829,NA,91,0,RE,Outgrew window,
+45,182491,litu,1831,124.58,440,1,RE,NA,
+46,182693,litu,1830,NA,894,1,RE,No band,
+47,190655,litu,1907,105.15,583,1,RE,NA,
+48,192437,litu,1925,NA,463,0,RE,Loose band hanging off,
+49,192484,quru,1926,133.2,457,0,RE,Very close to outgrowing window but hasn’t yet_ I think I overwrote the previous measure with my 11/23 measure!,
+50,192527,litu,1928,126.19,529,1,RE,Ver close to outgrowing window but hasn’t yet,
+51,192546,litu,1929,141.42,555,1,RE,Will outgrow soon,
+52,200151,litu,2002,125.32,723,1,RE,NA,
+53,200551,litu,2005,33.71,602,0,RE,NA,
+54,201264,litu,2014,NA,451,1,RE,"broken, band removed",
+55,201432,quve,2016,138.88,457,1,RE,NA,
+56,202201,cato,2017,NA,151,0,RE,NA,
+57,202337,cagl,2023,150.82,461,1,RE,NA,
+58,202686,ulru,2025,NA,142,1,RE,No band yet,
